@@ -380,7 +380,16 @@ document.getElementById('signOut').addEventListener('click', function() {
     }
 });
 
-// bonus 1
+
+
+
+
+
+
+
+
+// ........................................
+// bonus 2
 
 const x = "5";
 
@@ -405,7 +414,13 @@ const stu = {
 
 stu.sayHi();
 
+
+
+
+// ........................................
 // bonus 2
+
+
 
 function sum(...numbers) {
     return numbers.reduce(function(total, number) {
