@@ -389,7 +389,7 @@ document.getElementById('signOut').addEventListener('click', function() {
 
 
 // ........................................
-// bonus 2
+// bonus 1
 
 const x = "5";
 
