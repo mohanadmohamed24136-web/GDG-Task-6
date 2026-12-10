@@ -1,0 +1,54 @@
+/* responsive */
+
+@media (max-width: 750px) {
+    body {
+        padding: 20px 12px;
+    }
+    .auth-section {
+        grid-template-columns: 1fr;
+    }
+    .form-side {
+        padding: 45px 30px;
+    }
+    .heading {
+        margin-top: 40px;
+    }
+    .welcome-side {
+        display: none;
+    }
+    .quote-content {
+        padding: 60px 20px 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-side {
+        padding: 35px 20px;
+    }
+    .heading h1 {
+        font-size: 29px;
+    }
+    .navbar {
+        height: 65px;
+        padding: 0 18px;
+    }
+    .quote-content {
+        padding: 55px 15px 35px;
+    }
+    .welcome-heading h1 {
+        font-size: 32px;
+    }
+    .quote-card {
+        min-height: 280px;
+        padding: 35px 20px;
+    }
+    .quote-card blockquote {
+        font-size: 25px;
+    }
+    .quote-buttons {
+        flex-direction: column;
+    }
+    .quote-buttons button {
+        width: 100%;
+    }
+}

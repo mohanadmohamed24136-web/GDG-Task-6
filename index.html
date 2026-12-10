@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Night Notes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responive.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- sign up and sign in -->
+
+        <section class="auth-section" id="authSection">
+
+            <div class="form-side">
+
+                <div class="form-content">
+
+                    <p class="brand">Night Notes</p>
+
+                    <div class="heading">
+                        <p class="small-title" id="formSubtitle">SIGN UP</p>
+
+                        <h1 id="formTitle">Create an account</h1>
+
+                        <p id="formDescription">
+                            Enter your details to get started.
+                        </p>
+                    </div>
+
+                    <form id="authForm" novalidate>
+
+                        <div class="input-group" id="nameGroup">
+                            <label for="name">Your name</label>
+
+                            <input type="text" id="name" placeholder="Enter your name" autocomplete="name">
+
+                            <small id="nameError" class="error"></small>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="email">Email address</label>
+
+                            <input type="email" id="email" placeholder="name@example.com" autocomplete="email">
+
+                            <small id="emailError" class="error"></small>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="password">Password</label>
+
+                            <div class="password-box">
+                                <input type="password" id="password" placeholder="At least 8 characters" autocomplete="current-password">
+
+                                <button type="button" id="togglePassword">
+                                    Show
+                                </button>
+                            </div>
+
+                            <small id="passwordError" class="error"></small>
+                        </div>
+
+                        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+
+                        <button type="submit" class="submit-button">
+                            <span id="submitText">Create account</span>
+                        </button>
+
+                    </form>
+
+                    <div class="switch-form">
+                        <span id="switchMessage">Already have an account?</span>
+
+                        <button type="button" id="switchForm">
+                            Sign in
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="welcome-side">
+
+                <p class="brand">Night Notes</p>
+
+                <div class="welcome-text">
+                    <p class="small-title">A MOMENT FOR YOURSELF</p>
+
+                    <h2>Sometimes a few words are enough.</h2>
+
+                    <p>
+                        Find a quote, take a break, and enjoy the moment.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- quote generator -->
+
+        <section class="quote-section" id="quoteSection" hidden>
+
+            <header class="navbar">
+
+                <p class="brand">Night Notes</p>
+
+                <button type="button" id="signOut">
+                    Sign out
+                </button>
+
+            </header>
+
+
+            <div class="quote-content">
+
+                <div class="welcome-heading">
+                    <h1>Hello, <span id="userName">there</span>!</h1>
+
+                    <p>Here is your quote for today.</p>
+                </div>
+
+
+                <div class="quote-card">
+
+                    <p class="quote-label">TODAY'S QUOTE</p>
+
+                    <blockquote id="quoteText" aria-live="polite">
+                        Your next quote is waiting.
+                    </blockquote>
+
+                    <p class="author" id="quoteAuthor"></p>
+
+                </div>
+
+
+                <div class="quote-buttons">
+
+                    <button type="button" id="newQuote">
+                        New Quote
+                    </button>
+
+                    <button type="button" id="copyQuote">
+                        Copy Quote
+                    </button>
+
+                </div>
+
+                <p id="quoteStatus" class="quote-status" role="status" aria-live="polite">
+                    Choose a quote to get started.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="./js/main.js" defer></script>
+
+
+</body>
+
+</html>
